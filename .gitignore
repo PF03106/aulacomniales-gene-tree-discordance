@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+
+# Run outputs and logs (not part of the repository)
+logs/
+output/
+*.log
+slurm-*.out
+
+# Sequence data, alignments, trees and BLAST databases
+*.fa
+*.fas
+*.fasta
+*.fna
+*.phy
+*.nex
+*.tre
+*.nwk
+*.gz
+
+# Third-party binaries
+*.jar
+
+# Editors and OS
+.DS_Store
+.vscode/

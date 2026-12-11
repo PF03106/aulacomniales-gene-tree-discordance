@@ -1,0 +1,6 @@
+species path
+Calliergonella_cuspidata    /blue/mcdaniel/seyeonkim/w.pablo/extract_goflag_from_genome/input_genomes_for_fulldataset_with_flanking/GCA_982499555.1_cbCalCusp2.1_genomic.fna
+Thuidium_tamariscinum   /blue/mcdaniel/seyeonkim/w.pablo/extract_goflag_from_genome/input_genomes_for_fulldataset_with_flanking/GCA_947034885.2_cbThuTama2.2_genomic.fna
+Racopilum_cuspidigerum  /blue/mcdaniel/seyeonkim/w.pablo/extract_goflag_from_genome/input_genomes_for_fulldataset_with_flanking/GCA_050083975.1_ASM5008397v1_genomic.fna
+Aulacomnium_turgidum	/blue/mcdaniel/seyeonkim/synteny/aulacomnium/genome_input/aultur/aultur_renamed.fa
+Aulacomnium_androgynum	/blue/mcdaniel/seyeonkim/synteny/aulacomnium/genome_input/auland/auland_renamed.fa

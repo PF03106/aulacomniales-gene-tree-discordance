@@ -1,0 +1,20 @@
+# Main environment (called R_env in the scripts). Python and R packages used by most scripts.
+# Versions are those installed when the analyses were run.
+name: R_env
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.13
+  - numpy=2.4
+  - pandas=2.3
+  - biopython=1.88
+  - matplotlib=3.10
+  - r-base=4.4
+  - r-tidyverse=2.0
+  - r-ape=5.8
+  - r-pegas=1.4
+  - r-optparse=1.7
+  - r-htmlwidgets=1.6
+  - r-svglite=2.2
+  # chromoMap 4.1.1 was installed from CRAN inside R: install.packages("chromoMap")

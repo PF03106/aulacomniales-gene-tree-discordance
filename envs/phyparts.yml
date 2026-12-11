@@ -1,0 +1,13 @@
+# Used by 03_tree_stats/run_phyparts.sh to build and run the PhyParts jar for a cross-check.
+name: phyparts_env
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - openjdk
+  - maven
+  - git
+  - ete3
+  - parallel
+  - matplotlib
