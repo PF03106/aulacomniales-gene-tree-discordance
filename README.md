@@ -4,6 +4,8 @@ Analysis code for the GoFlag phylogenomic study of the moss order Aulacomniales:
 genetic diversity and divergence, and sex-linked loci.
 
 > **Status:** manuscript in preparation. Citation and data DOIs will be added on publication.
+>
+> Summary of this analysis is available [here](REPORT.md).
 
 ## Layout
 
