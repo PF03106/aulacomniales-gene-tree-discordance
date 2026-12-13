@@ -12,7 +12,7 @@ Aulacomniales and Hypnanae have had the same time to diversify since the Jurassi
 
 
 ### Old divergences record persistence but not process
-The three genera split in the mid-Jurassic, and within *Aulacomnium*, *A. heterostichum* and *A. androgynum* separated from the remaining species about 102 and 65 Ma, long before the PAT clade diverged. The deepest split within *H. mnioides* (~70 Ma) predates the final separation of South America, Antarctica and Australia (van den Ende et al., 2017), so Gondwanan vicariance remains plausible (McDaniel & Shaw, 2003). However, many bryophyte disjunctions once attributed to vicariance are now explained by long-distance dispersal (Patiño & Vanderpoorten, 2018), and present ranges cannot show where old lineages arose (Losos & Glor, 2003). Because lineage sorting at these nodes is nearly complete, the genome cannot fill this gap.
+The three genera split in the mid-Jurassic, and within *Aulacomnium*, *A. heterostichum* and *A. androgynum* separated from the remaining species about 102 and 65 Ma, long before the PAT clade (*A.palustre*, *A.acuminatum*, and *A.turgidum*) diverged. The deepest split within *H. mnioides* (~70 Ma) predates the final separation of South America, Antarctica and Australia (van den Ende et al., 2017), so Gondwanan vicariance remains plausible (McDaniel & Shaw, 2003). However, many bryophyte disjunctions once attributed to vicariance are now explained by long-distance dispersal (Patiño & Vanderpoorten, 2018), and present ranges cannot show where old lineages arose (Losos & Glor, 2003). Because lineage sorting at these nodes is nearly complete, the genome cannot fill this gap.
 
 
 ![Phylogenetic relationships and divergence-time estimates of Aulacomniales.](figures/figure1.jpg)
