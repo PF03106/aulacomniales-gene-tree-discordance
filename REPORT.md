@@ -2,7 +2,7 @@
 
 ## Introduction
  Species richness is distributed unevenly across the tree of life, and even sister lineages, which have had the same time to diversify, can differ by orders of magnitude. Most studies explain such contrasts from the species-rich side, by asking what accelerated diversification (Rabosky, 2009; Donoghue & Sanderson, 2015). Species-poor lineages receive less attention, partly because diversification rates estimated from few tips are imprecise (Davis et al., 2013). Their history can still be read in two ways. Divergence times show whether the surviving lineages persisted separately for a long time or arose recently (Near et al., 2014). For recent divergences, conflict among gene trees can show how species formed, through incomplete lineage sorting, gene flow or, where sex is genetically determined, sex-linked genes.
-
+ 
  The moss order Aulacomniales shows this contrast. It split from Hypnanae, the largest radiation of mosses (~6,000 species; Johnson et al., 2016; Liu et al., 2019), in the Jurassic (Sánchez-Ganfornina & Bell, 2024), yet contains only 12 species (Bell et al., 2007). It may also hold both kinds of history. *Hymenodontopsis* and *Mesochaete* have narrow Southern Hemisphere ranges, including an Australasia–South America disjunction, whereas several *Aulacomnium* species are widespread and overlap across the boreal zone, and most species are dioicous. Using target enrichment with the GoFlag 451 probe set (Breinholt et al., 2021), we date these divergences and separate the sources of gene tree conflict to ask how this ancient, species-poor lineage assembled its diversity.
 ---
 
@@ -15,7 +15,7 @@ The three genera split in the mid-Jurassic, and within *Aulacomnium*, *A. hetero
 
 
 ![Phylogenetic relationships and divergence-time estimates of Aulacomniales.](figures/figure1.jpg)
-**Figure 1. Phylogenetic relationships and divergence-time estimates of Aulacomniales.**The left panel shows the time-calibrated phylogeny inferred using RelTime, with node ages expressed in millions of years (Ma). Horizontal bars indicate uncertainty in divergence-time estimates, while black and white circles represent secondary and fossil calibration points, respectively. The right panel shows the ML phylogeny inferred from 420 loci representing 230 nuclear genes. Pie charts at internal nodes represent quartet frequencies from wASTRAL. Node support values are reported as UFBoot, SH-aLRT, and local posterior probability (LPP), respectively. Support values are shown only when at least one metric is below its maximum (100/100/1), except within the Aulacomnium, where intraspecific relationships generally received lower support.
+**Figure 1. Phylogenetic relationships and divergence-time estimates of Aulacomniales.** The left panel shows the time-calibrated phylogeny inferred using RelTime, with node ages expressed in millions of years (Ma). Horizontal bars indicate uncertainty in divergence-time estimates, while black and white circles represent secondary and fossil calibration points, respectively. The right panel shows the ML phylogeny inferred from 420 loci representing 230 nuclear genes. Pie charts at internal nodes represent quartet frequencies from wASTRAL. Node support values are reported as UFBoot, SH-aLRT, and local posterior probability (LPP), respectively. Support values are shown only when at least one metric is below its maximum (100/100/1), except within the Aulacomnium, where intraspecific relationships generally received lower support.
 
 
 ### Young divergences retain a genomic record
